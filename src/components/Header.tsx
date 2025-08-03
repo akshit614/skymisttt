@@ -23,8 +23,8 @@ const Header = () => {
             {/* <div className="w-10 h-10 bg-gradient-to-br from-amber-700 to-amber-900 rounded-lg flex items-center justify-center">
               <img className="w-6 h-6 text-white" src='logo1.png'/>
             </div> */}
-              <img className="w-40 h-12 text-white" src='logo1.png'/>
-            <span className="text-2xl font-bold text-amber-900">SKYMYST</span>
+              <img className="w-40 h-12 text-custom-color" src='logo1.png'/>
+            <span className="text-2xl font-bold text-amber-700">SKYMYST</span>
           </div>
           <nav className={`${isScrolled ? 'hidden' : 'hidden md:flex'} items-center space-x-8`}>
             <a href="#services" className="text-amber-800 hover:text-amber-600 transition-colors font-medium">Services</a>
@@ -51,7 +51,7 @@ const Header = () => {
                 <div className="w-8 h-8 bg-gradient-to-br from-amber-700 to-amber-900 rounded-lg flex items-center justify-center">
                   <Cloud className="w-5 h-5 text-white" />
                 </div>
-                <span className="text-xl font-bold text-amber-900">SKYMYST</span>
+                <span className="text-xl font-bold text-amber-700">SKYMYST</span>
               </div>
               <button 
                 onClick={() => setIsMenuOpen(false)}
@@ -64,7 +64,7 @@ const Header = () => {
             <nav className="space-y-6 bg-white p-4 rounded-xl shadow-lg">
               <a 
                 href="#services" 
-                className="flex items-center space-x-3 text-amber-800 hover:text-amber-600 transition-colors font-medium text-lg"
+                className="flex items-center space-x-3 text-custom-color hover:text-custom-colordark transition-colors font-medium text-lg"
                 onClick={() => setIsMenuOpen(false)}
               >
                 <Home className="w-5 h-5" />
@@ -72,7 +72,7 @@ const Header = () => {
               </a>
               <a 
                 href="#about" 
-                className="flex items-center space-x-3 text-amber-800 hover:text-amber-600 transition-colors font-medium text-lg"
+                className="flex items-center space-x-3 text-custom-color hover:text-custom-colordark transition-colors font-medium text-lg"
                 onClick={() => setIsMenuOpen(false)}
               >
                 <Info className="w-5 h-5" />
@@ -80,7 +80,7 @@ const Header = () => {
               </a>
               <a 
                 href="#audience" 
-                className="flex items-center space-x-3 text-amber-800 hover:text-amber-600 transition-colors font-medium text-lg"
+                className="flex items-center space-x-3 text-custom-color hover:text-custom-colordark transition-colors font-medium text-lg"
                 onClick={() => setIsMenuOpen(false)}
               >
                 <Users className="w-5 h-5" />
@@ -88,7 +88,7 @@ const Header = () => {
               </a>
               <a 
                 href="#contact" 
-                className="flex items-center space-x-3 bg-amber-700 text-white px-6 py-3 rounded-full hover:bg-amber-800 transition-colors font-medium text-lg"
+                className="flex items-center space-x-3 bg-custom-color  hover:bg-custom-colordark text-white px-6 py-3 rounded-full transition-colors font-medium text-lg"
                 onClick={() => setIsMenuOpen(false)}
               >
                 <Phone className="w-5 h-5" />
